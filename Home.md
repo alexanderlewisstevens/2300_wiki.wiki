@@ -3,7 +3,7 @@ Link to the most updated Assessments
 https://www.overleaf.com/read/krtmqzwbpkdt#42d6db
 
 # Core 1 sections
-[[1_The_Foundations_Logic_and_Proofs_1.1_Propositional_Logic]]
+[[1.1_Propositional_Logic]]
 [[1_The_Foundations_Logic_and_Proofs_1.2_Applications_of_Propositional_Logic]]
 [[1_The_Foundations_Logic_and_Proofs_1.3_Propositional_Equivalences]]
 [[1_The_Foundations_Logic_and_Proofs_1.4_Predicates_and_Quantifiers]]
